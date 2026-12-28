@@ -1,0 +1,163 @@
+{
+  "ok": true,
+  "fail_reason": "",
+  "out_dir": "/home/ros2/roadslam_virtual_test/20261227_121740",
+  "route": "loop",
+  "frames": 150,
+  "image_size": [
+    640,
+    480
+  ],
+  "duration_drive_s": 100.0,
+  "speed": 0.2,
+  "slam_status": {
+    "init": 23,
+    "tracking": 124,
+    "lost": 3
+  },
+  "keyframes": 22,
+  "map_points": 5330,
+  "mean_reproj_px": 10.036373887821714,
+  "loops": 1,
+  "engine_version": "2026-12-27-r3",
+  "loop_events": [
+    {
+      "frame": 105,
+      "kf": 14,
+      "candidate": 2,
+      "drift": 0.0465
+    }
+  ],
+  "removed_dynamic": 344,
+  "relocations": 0,
+  "grid": {
+    "free_cells": 3515,
+    "occupied_cells": 929,
+    "known_cells": 4444,
+    "coverage": 0.1476068688344903,
+    "free_area": 8.787500000000001,
+    "occupied_area": 2.3225000000000002,
+    "extent": [
+      3.85,
+      19.55
+    ],
+    "resolution": 0.05
+  },
+  "ate": {
+    "ok": 1.0,
+    "rmse": 1.4742557484563703,
+    "mean": 1.338592789429502,
+    "max": 2.411740808629485,
+    "median": 1.3176522333597838,
+    "scale": 0.9238156480149476,
+    "est_length": 14.007731355457393,
+    "gt_length": 10.391565458076272,
+    "relative_error": 0.14187041927456523,
+    "n": 200.0
+  },
+  "compare": {
+    "full": {
+      "label": "全部开启",
+      "elapsed_s": 5.71,
+      "status": {
+        "init": 23,
+        "tracking": 124,
+        "lost": 3
+      },
+      "keyframes": 22,
+      "points": 5330,
+      "loops": 1,
+      "removed_dynamic": 344,
+      "relocations": 0,
+      "mean_reproj_px": 10.036,
+      "ate": {
+        "ok": 1.0,
+        "rmse": 1.4742557484563703,
+        "mean": 1.338592789429502,
+        "max": 2.411740808629485,
+        "median": 1.3176522333597838,
+        "scale": 0.9238156480149476,
+        "est_length": 14.007731355457393,
+        "gt_length": 10.391565458076272,
+        "relative_error": 0.14187041927456523,
+        "n": 200.0
+      }
+    },
+    "no_loop": {
+      "label": "关闭回环",
+      "elapsed_s": 5.27,
+      "status": {
+        "init": 23,
+        "tracking": 124,
+        "lost": 3
+      },
+      "keyframes": 22,
+      "points": 5343,
+      "loops": 0,
+      "removed_dynamic": 339,
+      "relocations": 0,
+      "mean_reproj_px": 5.554,
+      "ate": {
+        "ok": 1.0,
+        "rmse": 1.3618766375478952,
+        "mean": 1.1477920949359224,
+        "max": 2.6611775211938657,
+        "median": 1.2570860426812522,
+        "scale": 1.183712911489688,
+        "est_length": 11.940376219606637,
+        "gt_length": 10.391577171534596,
+        "relative_error": 0.13105581713606015,
+        "n": 200.0
+      }
+    },
+    "no_dyn": {
+      "label": "关闭动态剔除",
+      "elapsed_s": 5.65,
+      "status": {
+        "init": 23,
+        "tracking": 126,
+        "lost": 1
+      },
+      "keyframes": 22,
+      "points": 5862,
+      "loops": 1,
+      "removed_dynamic": 0,
+      "relocations": 0,
+      "mean_reproj_px": 20.253,
+      "ate": {
+        "ok": 1.0,
+        "rmse": 1.18072942635363,
+        "mean": 1.0256302828561712,
+        "max": 2.309628116883408,
+        "median": 0.8570023527717566,
+        "scale": 1.097277117876339,
+        "est_length": 16.109211340814834,
+        "gt_length": 10.391643879164874,
+        "relative_error": 0.11362296861625319,
+        "n": 200.0
+      }
+    }
+  },
+  "gt_points": 637,
+  "diagnostics": {
+    "got_odom": true,
+    "got_image": true,
+    "image_topic": "/camera/camera/image_raw",
+    "camera_publishers": 1,
+    "topics": [
+      "/camera/camera/camera_info",
+      "/camera/camera/image_raw",
+      "/clock",
+      "/cmd_vel",
+      "/ground_truth/odom",
+      "/joint_states",
+      "/odom",
+      "/parameter_events",
+      "/performance_metrics",
+      "/robot_description",
+      "/rosout",
+      "/tf",
+      "/tf_static"
+    ]
+  }
+}

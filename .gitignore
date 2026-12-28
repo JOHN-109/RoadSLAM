@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Local tools / IDE
+.tools/
+.idea/
+.vscode/
+*.swp
+
+# Runtime outputs (results curated separately under results/)
+sessions/
+logs/
+.tmp/
+*.log.tmp
+
+# ROS / Gazebo build artifacts
+build/
+install/
+log/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "fail_reason": "",
+  "out_dir": "/home/ros2/roadslam_virtual_test/20261219_123446",
+  "frames": 85,
+  "image_size": [
+    640,
+    480
+  ],
+  "duration_drive_s": 42.0,
+  "speed": 0.3,
+  "slam_status": {
+    "init": 23,
+    "tracking": 59,
+    "lost": 3
+  },
+  "keyframes": 11,
+  "map_points": 2325,
+  "mean_reproj_px": 1.607601759724008,
+  "ate": {
+    "ok": 1.0,
+    "rmse": 0.030014830986016004,
+    "mean": 0.026269712861186813,
+    "max": 0.07345347111046872,
+    "median": 0.02245503363326752,
+    "scale": 2.3896407591860163,
+    "est_length": 8.28840591371355,
+    "gt_length": 8.19379884437705,
+    "relative_error": 0.003663115431081582,
+    "n": 200.0
+  },
+  "gt_points": 345,
+  "diagnostics": {
+    "got_odom": true,
+    "got_image": true,
+    "image_topic": "/camera/camera/image_raw",
+    "camera_publishers": 1,
+    "topics": [
+      "/camera/camera/camera_info",
+      "/camera/camera/image_raw",
+      "/clock",
+      "/cmd_vel",
+      "/ground_truth/odom",
+      "/joint_states",
+      "/odom",
+      "/parameter_events",
+      "/performance_metrics",
+      "/robot_description",
+      "/rosout",
+      "/tf",
+      "/tf_static"
+    ]
+  }
+}

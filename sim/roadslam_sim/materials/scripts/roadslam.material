@@ -1,0 +1,142 @@
+// RoadSLAM 走廊世界材质定义
+// 贴图位于 ../textures/，启动 launch 时会把 materials/scripts 与 materials/textures
+// 加入 GAZEBO_RESOURCE_PATH，因此这里直接写文件名即可。
+
+material RoadSLAM/Wall
+{
+  technique
+  {
+    pass
+    {
+      ambient  0.72 0.72 0.72 1
+      diffuse  0.94 0.94 0.92 1
+      specular 0.04 0.04 0.04 1 2
+      texture_unit
+      {
+        texture corridor_wall.png
+        filtering trilinear
+        scale 12 1.3
+      }
+    }
+  }
+}
+
+material RoadSLAM/Floor
+{
+  technique
+  {
+    pass
+    {
+      ambient  0.66 0.66 0.66 1
+      diffuse  0.88 0.88 0.86 1
+      specular 0.12 0.12 0.12 1 6
+      texture_unit
+      {
+        texture corridor_floor.png
+        filtering trilinear
+        scale 15 4
+      }
+    }
+  }
+}
+
+material RoadSLAM/Ceiling
+{
+  technique
+  {
+    pass
+    {
+      ambient  0.80 0.80 0.82 1
+      diffuse  0.92 0.92 0.94 1
+      specular 0.02 0.02 0.02 1 1
+    }
+  }
+}
+
+material RoadSLAM/Door
+{
+  technique
+  {
+    pass
+    {
+      ambient  0.60 0.60 0.60 1
+      diffuse  0.88 0.88 0.88 1
+      specular 0.08 0.08 0.08 1 4
+      texture_unit
+      {
+        texture door.png
+        filtering trilinear
+        scale 1 1
+      }
+    }
+  }
+}
+
+material RoadSLAM/PosterA
+{
+  technique
+  {
+    pass
+    {
+      ambient  0.85 0.85 0.85 1
+      diffuse  1 1 1 1
+      specular 0.05 0.05 0.05 1 2
+      texture_unit { texture poster_a.png  filtering trilinear }
+    }
+  }
+}
+
+material RoadSLAM/PosterB
+{
+  technique
+  {
+    pass
+    {
+      ambient  0.85 0.85 0.85 1
+      diffuse  1 1 1 1
+      specular 0.05 0.05 0.05 1 2
+      texture_unit { texture poster_b.png  filtering trilinear }
+    }
+  }
+}
+
+material RoadSLAM/PosterC
+{
+  technique
+  {
+    pass
+    {
+      ambient  0.85 0.85 0.85 1
+      diffuse  1 1 1 1
+      specular 0.05 0.05 0.05 1 2
+      texture_unit { texture poster_c.png  filtering trilinear }
+    }
+  }
+}
+
+material RoadSLAM/Wood
+{
+  technique
+  {
+    pass
+    {
+      ambient  0.55 0.45 0.35 1
+      diffuse  0.80 0.62 0.44 1
+      specular 0.10 0.10 0.10 1 8
+      texture_unit { texture wood.png  filtering trilinear }
+    }
+  }
+}
+
+material RoadSLAM/Metal
+{
+  technique
+  {
+    pass
+    {
+      ambient  0.40 0.42 0.45 1
+      diffuse  0.62 0.65 0.68 1
+      specular 0.55 0.55 0.55 1 40
+    }
+  }
+}
